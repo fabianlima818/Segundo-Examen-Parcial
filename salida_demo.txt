@@ -1,0 +1,117 @@
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Ingrese el valor a insertar al inicio: Elemento insertado al inicio correctamente.
+Lista: 10 <-> (circular -> 10)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Ingrese el valor a insertar al final: Elemento insertado al final correctamente.
+Lista: 10 <-> 20 <-> (circular -> 10)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Ingrese el valor a insertar al inicio: Elemento insertado al inicio correctamente.
+Lista: 5 <-> 10 <-> 20 <-> (circular -> 5)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Ingrese el valor a buscar: Resultado: elemento encontrado.
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Elemento eliminado al final correctamente.
+Lista: 5 <-> 10 <-> (circular -> 5)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Elemento eliminado al inicio correctamente.
+Lista: 10 <-> (circular -> 10)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Lista: 10 <-> (circular -> 10)
+
+========================================
+ LISTA DOBLEMENTE ENLAZADA CIRCULAR
+========================================
+1. Insertar al inicio
+2. Insertar al final
+3. Eliminar al inicio
+4. Eliminar al final
+5. Buscar elemento
+6. Imprimir lista
+7. Salir
+========================================
+Seleccione una opci?n: 
+Saliendo del programa...
+
